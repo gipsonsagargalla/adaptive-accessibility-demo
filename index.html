@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Adaptive Accessibility Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+   <div class="top-link" id="backLink" style="display: none;">
+    <a href="#" onclick="resetMode()">Back to Default Page...</a>
+</div>
+        <h1>Adaptive Accessibility Interface</h1>
+        <p class="subtitle">Select an accessibility mode below:</p>
+
+        <div class="buttons">
+            <button onclick="setMode('high-contrast')">High Contrast</button>
+            <button onclick="setMode('large-text')">Large Text</button>
+            <button onclick="setMode('easy-click')">Easy Click</button>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <h2>Website Accessibility Importance</h2>
+                <p>
+                    Accessible design ensures that users with visual, motor,
+                    or cognitive limitations can use digital products effectively.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Inclusive Interface Design</h2>
+                <p>
+                    Adaptive interfaces improve usability by adjusting layout,
+                    text size, and interaction targets according to user needs.
+                </p>
+            </div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
